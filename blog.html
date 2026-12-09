@@ -12,9 +12,12 @@
   <meta property="og:description" content="Expert tire and auto repair advice for NJ drivers. Safety tips, maintenance guides, and money-saving insights.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://madisonavenuetiresandwheels.com/madison-logo.png">
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-async-css>
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -130,11 +133,12 @@
 </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- NAVIGATION -->
   <nav class="navbar">
     <a href="index.html" class="navbar__logo">
-      <img src="madison-logo.png" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="navbar__logo-img">
+      <img width="262" height="180" src="madison-logo.webp" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="navbar__logo-img">
     </a>
     <div class="navbar__links" id="navLinks">
       <a href="index.html">HOME</a>
@@ -144,12 +148,13 @@
       <a href="contact.html">CONTACT</a>
     </div>
     <a href="tel:9732793737" class="navbar__cta">
-      <i data-lucide="phone"></i> (973) 279-3737
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> (973) 279-3737
     </a>
-    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu">
-      <i data-lucide="menu"></i>
+    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-open lucide lucide-menu" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-close lucide lucide-x" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
     </button>
   </nav>
+  <main id="main">
 
   <!-- PAGE HERO -->
   <section class="page-hero">
@@ -163,14 +168,14 @@
   <section class="section section--dark">
     <div class="featured-article">
       <div class="featured-article__image fade-in-left">
-        <img src="https://images.unsplash.com/photo-1751601397743-fed8bbfd2965?w=800&h=480&fit=crop" alt="Close-up of a car tire tread showing tread depth and wear patterns">
+        <img width="800" height="480" fetchpriority="high" src="https://images.unsplash.com/photo-1751601397743-fed8bbfd2965?w=800&h=480&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1751601397743-fed8bbfd2965?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1751601397743-fed8bbfd2965?w=600&h=360&fit=crop&auto=format&q=70 600w, https://images.unsplash.com/photo-1751601397743-fed8bbfd2965?w=800&h=480&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Close-up of a car tire tread showing tread depth and wear patterns">
       </div>
       <div class="featured-article__content fade-in-right">
         <span class="featured-badge">FEATURED</span>
         <h2>HOW TO KNOW WHEN YOUR TIRES NEED REPLACING</h2>
         <p>Worn tires are one of the biggest safety risks on the road. Here are the warning signs every driver should know, and what to do before it's too late.</p>
         <span class="featured-article__meta">Feb 17, 2026 &middot; 5 min read &middot; Written by <a href='https://onyxxmediagroup.com/' target='_blank' style='color: #00A3FF;'>Onyxx Media Group</a></span>
-        <a href="blog-when-to-replace-tires.html" class="btn btn--primary">READ ARTICLE <i data-lucide="arrow-right"></i></a>
+        <a href="blog-when-to-replace-tires.html" class="btn btn--primary">READ ARTICLE <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -185,7 +190,7 @@
       <!-- Feb 14 -->
       <a href="blog-winter-tires-paterson.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="images/blog-winter-tires-snow.jpg" alt="Car driving on a wet road in snowy winter weather" style="object-fit:cover;width:100%;height:100%">
+          <img width="800" height="480" loading="lazy" decoding="async" src="images/blog-winter-tires-snow.jpg" alt="Car driving on a wet road in snowy winter weather" style="object-fit:cover;width:100%;height:100%">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">SEASONAL</span>
@@ -197,7 +202,7 @@
       <!-- Feb 10 -->
       <a href="blog-brake-warning-signs.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://plus.unsplash.com/premium_photo-1741027216325-71980e5dd3c0?w=600&h=360&fit=crop" alt="Close-up of brake disc rotor showing brake system components">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1741027216325-71980e5dd3c0?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1741027216325-71980e5dd3c0?w=400&h=240&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1741027216325-71980e5dd3c0?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Close-up of brake disc rotor showing brake system components">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">MAINTENANCE</span>
@@ -209,7 +214,7 @@
       <!-- Feb 7 -->
       <a href="blog-flat-tire-at-night.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://images.unsplash.com/photo-1762539720707-f472fd57d3f2?w=600&h=360&fit=crop" alt="Car driving on a dark street at night with flat tire risk">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1762539720707-f472fd57d3f2?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1762539720707-f472fd57d3f2?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1762539720707-f472fd57d3f2?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Car driving on a dark street at night with flat tire risk">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">EMERGENCY</span>
@@ -221,7 +226,7 @@
       <!-- Feb 3 -->
       <a href="blog-penny-test-tire-tread.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="images/blog-penny-test-tread.jpg" alt="Close-up of tire tread showing tread depth and groove patterns" style="object-fit:cover;width:100%;height:100%">
+          <img width="800" height="480" loading="lazy" decoding="async" src="images/blog-penny-test-tread.jpg" alt="Close-up of tire tread showing tread depth and groove patterns" style="object-fit:cover;width:100%;height:100%">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">TIPS</span>
@@ -233,7 +238,7 @@
       <!-- Jan 30 -->
       <a href="blog-all-season-vs-winter-tires.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://images.unsplash.com/photo-1580893023014-425a1a43de92?w=600&h=360&fit=crop" alt="Winter tire on snow showing tread grip in cold weather">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1580893023014-425a1a43de92?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1580893023014-425a1a43de92?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1580893023014-425a1a43de92?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Winter tire on snow showing tread grip in cold weather">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">SAFETY</span>
@@ -245,7 +250,7 @@
       <!-- Jan 27 -->
       <a href="blog-wheel-alignment.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=600&h=360&fit=crop" alt="Mechanic performing wheel alignment service in garage">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=400&h=240&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic performing wheel alignment service in garage">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">SERVICE</span>
@@ -257,7 +262,7 @@
       <!-- Jan 23 -->
       <a href="blog-new-vs-used-tires.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://images.unsplash.com/photo-1756362401834-abd8e83208f3?w=600&h=360&fit=crop" alt="Close-up of stacked tires showing tread wear comparison">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1756362401834-abd8e83208f3?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1756362401834-abd8e83208f3?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1756362401834-abd8e83208f3?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Close-up of stacked tires showing tread wear comparison">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">GUIDE</span>
@@ -269,7 +274,7 @@
       <!-- Jan 20 -->
       <a href="blog-tire-pressure.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://plus.unsplash.com/premium_photo-1682148718244-c572fbc0540d?w=600&h=360&fit=crop" alt="Mechanic checking tire pressure with gauge">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1682148718244-c572fbc0540d?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1682148718244-c572fbc0540d?w=400&h=240&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1682148718244-c572fbc0540d?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic checking tire pressure with gauge">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">TIPS</span>
@@ -281,7 +286,7 @@
       <!-- Jan 17 -->
       <a href="blog-tire-rotation-guide.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://images.unsplash.com/photo-1730461747788-ced66cb36434?w=600&h=360&fit=crop" alt="Car elevated on lift for tire rotation service">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1730461747788-ced66cb36434?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1730461747788-ced66cb36434?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1730461747788-ced66cb36434?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Car elevated on lift for tire rotation service">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">MAINTENANCE</span>
@@ -293,7 +298,7 @@
       <!-- Jan 14 -->
       <a href="blog-best-tire-brands-nj.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://plus.unsplash.com/premium_photo-1675715777061-284813bb609b?w=600&h=360&fit=crop" alt="Close-up of quality tire tread showing premium tire brand">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1675715777061-284813bb609b?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1675715777061-284813bb609b?w=400&h=240&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1675715777061-284813bb609b?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Close-up of quality tire tread showing premium tire brand">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">PERFORMANCE</span>
@@ -305,7 +310,7 @@
       <!-- Jan 10 -->
       <a href="blog-brake-pads-vs-rotors.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://images.unsplash.com/photo-1769218401807-5495675a2eb1?w=600&h=360&fit=crop" alt="Close-up of brake pads and rotor assembly on car">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1769218401807-5495675a2eb1?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1769218401807-5495675a2eb1?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1769218401807-5495675a2eb1?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Close-up of brake pads and rotor assembly on car">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">SAFETY</span>
@@ -317,7 +322,7 @@
       <!-- Jan 7 -->
       <a href="blog-winter-road-trip-checklist.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://plus.unsplash.com/premium_photo-1668799886311-592c6a53b52b?w=600&h=360&fit=crop" alt="Car driving down a snowy road on a winter road trip">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1668799886311-592c6a53b52b?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1668799886311-592c6a53b52b?w=400&h=240&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1668799886311-592c6a53b52b?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Car driving down a snowy road on a winter road trip">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">ROAD TRIPS</span>
@@ -329,7 +334,7 @@
       <!-- Jan 4 -->
       <a href="blog-driving-on-black-ice.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="https://images.unsplash.com/photo-1538625676040-e8499f191590?w=600&h=360&fit=crop" alt="Snow covered icy road showing black ice driving conditions">
+          <img width="600" height="360" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1538625676040-e8499f191590?w=600&h=360&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1538625676040-e8499f191590?w=400&h=240&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1538625676040-e8499f191590?w=600&h=360&fit=crop&auto=format&q=70 600w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Snow covered icy road showing black ice driving conditions">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">SEASONAL</span>
@@ -341,7 +346,7 @@
       <!-- Jan 1 -->
       <a href="blog-2026-maintenance-checklist.html" class="blog-card fade-in">
         <div class="blog-card__image">
-          <img src="images/blog-maintenance-checklist.jpg" alt="Mechanic inspecting car engine during vehicle maintenance service" style="object-fit:cover;width:100%;height:100%">
+          <img width="800" height="480" loading="lazy" decoding="async" src="images/blog-maintenance-checklist.jpg" alt="Mechanic inspecting car engine during vehicle maintenance service" style="object-fit:cover;width:100%;height:100%">
         </div>
         <div class="blog-card__content">
           <span class="blog-card__category">GUIDE</span>
@@ -354,16 +359,18 @@
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <footer class="footer">
     <div class="footer__top">
       <div class="footer__brand">
         <div class="footer__brand-logo">
-          <img src="madison-logo.png" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="footer__brand-logo-img">
+          <img width="262" height="180" src="madison-logo.webp" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="footer__brand-logo-img">
         </div>
         <p>568 Madison Ave, Paterson, NJ 07514. Your neighborhood tire shop, open Mon–Fri 8am–6pm, Sat 8am–5pm.</p>
       </div>
       <div class="footer__col">
-        <h4>Services</h4>
+        <h2>Services</h2>
         <ul>
           <li><a href="services.html#auto-repair">Auto Repair, Foreign & Domestic</a></li>
           <li><a href="services.html#tire-sales">New & Used Tires</a></li>
@@ -372,36 +379,31 @@
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Company</h4>
+        <h2>Company</h2>
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="#">Careers</a></li>
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Contact</h4>
+        <h2>Contact</h2>
         <ul>
           <li><a href="tel:9732793737">(973) 279-3737</a></li>
           <li><a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank">568 Madison Ave</a></li>
           <li><a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank">Paterson, NJ 07514</a></li>
-          <li><a href="#" class="highlight">Open Mon–Fri 8am–6pm, Sat 8am–5pm</a></li>
+          <li><span class="highlight">Open Mon–Fri 8am–6pm, Sat 8am–5pm (Eastern Time)</span></li>
         </ul>
       </div>
     </div>
     <div class="footer__divider"></div>
     <div class="footer__bottom">
       <p>&copy; 2026 Madison Avenue Tires & Wheels, Inc. All rights reserved.</p>
-      <div class="footer__socials">
-        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
-      </div>
+      <nav class="footer__legal" aria-label="Legal"><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></nav>
     </div>
   </footer>
 
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="track.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

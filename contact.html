@@ -14,7 +14,9 @@
   <meta property="og:image" content="https://madisonavenuetiresandwheels.com/madison-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-async-css>
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -130,11 +132,12 @@
 </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- NAVIGATION -->
   <nav class="navbar">
     <a href="index.html" class="navbar__logo">
-      <img src="madison-logo.png" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="navbar__logo-img">
+      <img width="262" height="180" src="madison-logo.webp" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="navbar__logo-img">
     </a>
     <div class="navbar__links" id="navLinks">
       <a href="index.html">HOME</a>
@@ -144,12 +147,13 @@
       <a href="contact.html" class="active">CONTACT</a>
     </div>
     <a href="tel:9732793737" class="navbar__cta">
-      <i data-lucide="phone"></i> (973) 279-3737
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> (973) 279-3737
     </a>
-    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu">
-      <i data-lucide="menu"></i>
+    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-open lucide lucide-menu" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-close lucide lucide-x" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
     </button>
   </nav>
+  <main id="main">
 
   <!-- PAGE HERO -->
   <section class="page-hero">
@@ -162,60 +166,61 @@
   <!-- CONTACT BODY -->
   <section class="contact-body">
     <form class="contact-form" id="contactForm">
-      <h3>SEND US A MESSAGE</h3>
+      <h2>SEND US A MESSAGE</h2>
       <div class="form-row">
         <div class="form-group">
-          <label for="name">YOUR NAME</label>
-          <input type="text" id="name" name="name" placeholder="John Doe" required>
+          <label for="name">YOUR NAME <span class="form-hint">(required)</span></label>
+          <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="name" required>
         </div>
         <div class="form-group">
-          <label for="phone">PHONE NUMBER</label>
-          <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
+          <label for="phone">PHONE NUMBER <span class="form-hint">(optional)</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" autocomplete="tel">
         </div>
       </div>
       <div class="form-group">
-        <label for="email">EMAIL ADDRESS</label>
-        <input type="email" id="email" name="email" placeholder="you@email.com" required>
+        <label for="email">EMAIL ADDRESS <span class="form-hint">(required)</span></label>
+        <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required>
       </div>
       <div class="form-group">
-        <label for="message">MESSAGE</label>
+        <label for="message">MESSAGE <span class="form-hint">(required)</span></label>
         <textarea id="message" name="message" placeholder="Tell us about your vehicle and what you need..." required></textarea>
       </div>
+      <div id="formStatus" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
       <button type="submit" class="form-submit">
-        SEND MESSAGE <i data-lucide="send"></i>
+        SEND MESSAGE <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true" focusable="false"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
       </button>
     </form>
 
     <div class="contact-info">
       <div class="info-card">
-        <h3>VISIT OUR SHOP</h3>
+        <h2>VISIT OUR SHOP</h2>
         <div class="info-row">
-          <div class="info-row__icon"><i data-lucide="map-pin"></i></div>
+          <div class="info-row__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></div>
           <div class="info-row__text">
             <strong>568 Madison Avenue</strong>
             <span>Paterson, NJ 07514</span>
           </div>
         </div>
         <div class="info-row">
-          <div class="info-row__icon"><i data-lucide="phone"></i></div>
+          <div class="info-row__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></div>
           <div class="info-row__text">
             <strong>(973) 279-3737</strong>
-            <span>Call us anytime, we're open Mon–Fri 8am–6pm, Sat 8am–5pm</span>
+            <span>Call us during business hours: Mon–Fri 8am–6pm, Sat 8am–5pm (Eastern Time)</span>
           </div>
         </div>
         <div class="info-row">
-          <div class="info-row__icon"><i data-lucide="mail"></i></div>
+          <div class="info-row__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
           <div class="info-row__text">
-            <strong>info@madisontire.com</strong>
+            <strong><a href="mailto:sales@madisonavenuetiresandwheels.com" style="color:inherit">sales@<wbr>madisonavenuetiresandwheels.com</a></strong>
             <span>We usually respond within a few hours</span>
           </div>
         </div>
       </div>
 
       <div class="hours-card">
-        <h3>BUSINESS HOURS</h3>
+        <h2>BUSINESS HOURS</h2>
         <div class="hours-card__row">
-          <i data-lucide="sun"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
           <span>MON–FRI 8AM–6PM | SAT 8AM–5PM</span>
         </div>
         <p>Walk-ins always welcome — no appointment needed. Your trusted tire shop serving all of Passaic County.</p>
@@ -228,21 +233,23 @@
     <span class="section-label">FIND US</span>
     <h2>WE'RE ON MADISON AVE</h2>
     <div class="map-placeholder">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3017.8!2d-74.17!3d40.92!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDU1JzEyLjAiTiA3NMKwMTAnMTIuMCJX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <iframe title="Map: Madison Avenue Tires & Wheels, 568 Madison Ave, Paterson NJ" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3017.8!2d-74.17!3d40.92!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDU1JzEyLjAiTiA3NMKwMTAnMTIuMCJX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <footer class="footer">
     <div class="footer__top">
       <div class="footer__brand">
         <div class="footer__brand-logo">
-          <img src="madison-logo.png" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="footer__brand-logo-img">
+          <img width="262" height="180" src="madison-logo.webp" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="footer__brand-logo-img">
         </div>
         <p>568 Madison Ave, Paterson, NJ 07514. Your neighborhood tire shop, open Mon–Fri 8am–6pm, Sat 8am–5pm.</p>
       </div>
       <div class="footer__col">
-        <h4>Services</h4>
+        <h2>Services</h2>
         <ul>
           <li><a href="services.html#auto-repair">Auto Repair, Foreign & Domestic</a></li>
           <li><a href="services.html#tire-sales">New & Used Tires</a></li>
@@ -251,83 +258,32 @@
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Company</h4>
+        <h2>Company</h2>
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="#">Careers</a></li>
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Contact</h4>
+        <h2>Contact</h2>
         <ul>
           <li><a href="tel:9732793737">(973) 279-3737</a></li>
           <li><a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank">568 Madison Ave</a></li>
           <li><a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank">Paterson, NJ 07514</a></li>
-          <li><a href="#" class="highlight">Open Mon–Fri 8am–6pm, Sat 8am–5pm</a></li>
+          <li><span class="highlight">Open Mon–Fri 8am–6pm, Sat 8am–5pm (Eastern Time)</span></li>
         </ul>
       </div>
     </div>
     <div class="footer__divider"></div>
     <div class="footer__bottom">
       <p>&copy; 2026 Madison Avenue Tires & Wheels, Inc. All rights reserved.</p>
-      <div class="footer__socials">
-        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
-      </div>
+      <nav class="footer__legal" aria-label="Legal"><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></nav>
     </div>
   </footer>
 
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="track.js"></script>
   <script src="main.js"></script>
-  <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const GOOGLE_SHEET_URL = "https://script.google.com/a/macros/onyxxmediagroup.com/s/AKfycbyNGmZXf2hMX-sfRBfg9pdNhwYz7qE3aMEM-QeOObqucUWoiRTPDcuKdgzHOZp42rmK/exec";
-    const form = document.getElementById('contactForm');
-    if (!form) return;
-
-    form.addEventListener('submit', async function(e) {
-      e.preventDefault();
-      const submitBtn = form.querySelector('.form-submit');
-      const originalText = submitBtn.innerHTML;
-      submitBtn.textContent = "Sending...";
-      submitBtn.disabled = true;
-
-      const data = {
-        name: form.querySelector('[name="name"]')?.value || "",
-        phone: form.querySelector('[name="phone"]')?.value || "",
-        email: form.querySelector('[name="email"]')?.value || "",
-        service: "",
-        message: form.querySelector('[name="message"]')?.value || ""
-      };
-
-      try {
-        await fetch(GOOGLE_SHEET_URL, {
-          method: "POST",
-          body: JSON.stringify(data),
-          mode: "no-cors"
-        });
-        submitBtn.textContent = "Sent!";
-        submitBtn.style.background = "#10b981";
-        form.reset();
-        setTimeout(function() {
-          submitBtn.innerHTML = originalText;
-          submitBtn.style.background = "";
-          submitBtn.disabled = false;
-        }, 3000);
-      } catch (err) {
-        submitBtn.textContent = "Error - Try Again";
-        submitBtn.style.background = "#ef4444";
-        submitBtn.disabled = false;
-        setTimeout(function() {
-          submitBtn.innerHTML = originalText;
-          submitBtn.style.background = "";
-        }, 3000);
-      }
-    });
-  });
-  </script>
+  <script src="contact-form.js"></script>
 </body>
 </html>
