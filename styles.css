@@ -1302,6 +1302,16 @@ p {
   color: var(--gray-mid);
 }
 
+.info-row__maplink {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--blue-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .hours-card {
   background: linear-gradient(135deg, #0066FF, #00A3FF);
   border-radius: var(--radius);
@@ -1892,7 +1902,7 @@ p {
 /* --- Services Page: Hero with Background Image --- */
 .page-hero--services {
   position: relative;
-  background: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1600&h=600&fit=crop') center/cover no-repeat;
+  background: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&h=450&fit=crop&auto=format&q=70') center/cover no-repeat;
   min-height: 320px;
 }
 
