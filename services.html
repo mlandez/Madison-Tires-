@@ -12,11 +12,15 @@
   <meta property="og:description" content="Full-service auto repair. Foreign & domestic, new & used tires, high-speed balancing, tune-ups, brakes, shocks & wheel alignment. Open Mon–Fri 8am–6pm, Sat 8am–5pm.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://madisonavenuetiresandwheels.com/madison-logo.png">
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet" media="print" data-async-css>
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&amp;h=450&amp;fit=crop&amp;auto=format&amp;q=70">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
@@ -129,8 +133,7 @@
   "logo": "https://madisonavenuetiresandwheels.com/madison-logo.png",
   "image": "https://madisonavenuetiresandwheels.com/madison-logo.png",
   "description": "Tire shop in Paterson, NJ offering new tire sales, installation, flat repair, tire balancing, wheel alignment, and brake service. Serving Passaic County and surrounding areas.",
-  "telephone": "+19732793737",
-  "priceRange": "$",
+  "telephone": "+19732793737", 
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Debit Card",
   "address": {
@@ -143,8 +146,8 @@
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": "40.9168",
-    "longitude": "-74.1718"
+    "latitude": 40.921384,
+    "longitude": -74.1531806
   },
   "openingHoursSpecification": [
       {
@@ -205,7 +208,7 @@
   },
   "sameAs": [
     "https://www.yelp.com/biz/madison-tires-and-wheels-paterson",
-    "https://www.google.com/maps/place/568+Madison+Ave,+Paterson,+NJ+07514"
+    "https://www.google.com/maps?cid=16074173324072888085"
   ]
 }
 </script>
@@ -252,11 +255,12 @@
 </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- NAVIGATION -->
   <nav class="navbar">
     <a href="index.html" class="navbar__logo">
-      <img src="madison-logo.png" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="navbar__logo-img">
+      <img width="262" height="180" src="madison-logo.webp" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="navbar__logo-img">
     </a>
     <div class="navbar__links" id="navLinks">
       <a href="index.html">HOME</a>
@@ -266,12 +270,13 @@
       <a href="contact.html">CONTACT</a>
     </div>
     <a href="tel:9732793737" class="navbar__cta">
-      <i data-lucide="phone"></i> (973) 279-3737
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> (973) 279-3737
     </a>
-    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu">
-      <i data-lucide="menu"></i>
+    <button class="navbar__mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-open lucide lucide-menu" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-close lucide lucide-x" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
     </button>
   </nav>
+  <main id="main">
 
   <!-- PAGE HERO -->
   <section class="page-hero page-hero--services">
@@ -296,33 +301,33 @@
   <section class="section section--dark" id="auto-repair">
     <div class="service-detail">
       <div class="service-detail__image fade-in-left">
-        <img src="https://plus.unsplash.com/premium_photo-1663134418608-3866e5a0b88b?w=800&h=680&fit=crop" alt="Mechanic performing auto repair on foreign and domestic vehicles at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" fetchpriority="high" src="https://plus.unsplash.com/premium_photo-1663134418608-3866e5a0b88b?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1663134418608-3866e5a0b88b?w=400&h=340&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1663134418608-3866e5a0b88b?w=600&h=510&fit=crop&auto=format&q=70 600w, https://plus.unsplash.com/premium_photo-1663134418608-3866e5a0b88b?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic performing auto repair on foreign and domestic vehicles">
       </div>
       <div class="service-detail__content fade-in-right">
         <span class="section-label">AUTO REPAIR</span>
         <h2>FOREIGN & DOMESTIC AUTO REPAIR</h2>
         <p>Madison Avenue Tires & Wheels is a full-service auto repair shop handling both foreign and domestic vehicles. Whether you drive a Honda, Toyota, BMW, Mercedes, Ford, Chevy, Nissan, or Hyundai, our experienced mechanics know your vehicle inside and out.</p>
-        <p>We handle everything from engine diagnostics and electrical issues to cooling system repairs, belt and hose replacements, and exhaust work. No job is too big or too small. We use quality OEM and aftermarket parts and stand behind every repair.</p>
+        <p>We handle everything from engine diagnostics and electrical issues to cooling system repairs, belt and hose replacements, and exhaust work. No job is too big or too small. We use quality OEM and aftermarket parts.</p>
         <p>Open Mon–Fri 8am–6pm, Sat 8am–5pm at 568 Madison Ave in Paterson. Walk-ins welcome, no appointment needed. Serving Paterson, Clifton, Passaic, Totowa, Wayne, Fair Lawn, and all of Passaic County.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Foreign & domestic vehicles</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Engine diagnostics & electrical</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Cooling, belts, hoses & exhaust</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Open Mon–Fri 8am–6pm, Sat 8am–5pm, no appointment needed</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">BOOK AUTO REPAIR <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">BOOK AUTO REPAIR <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -333,7 +338,7 @@
   <section class="section" id="tire-sales">
     <div class="service-detail service-detail--reversed">
       <div class="service-detail__image fade-in-right">
-        <img src="https://images.unsplash.com/photo-1585252522525-4f9ad48a24ea?w=800&h=680&fit=crop&q=80" alt="New and used tires for sale at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1585252522525-4f9ad48a24ea?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://images.unsplash.com/photo-1585252522525-4f9ad48a24ea?w=400&h=340&fit=crop&auto=format&q=70 400w, https://images.unsplash.com/photo-1585252522525-4f9ad48a24ea?w=600&h=510&fit=crop&auto=format&q=70 600w, https://images.unsplash.com/photo-1585252522525-4f9ad48a24ea?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="New and used tires for sale">
       </div>
       <div class="service-detail__content fade-in-left">
         <span class="section-label">TIRES</span>
@@ -343,23 +348,23 @@
         <p>Need tires on a budget? Our quality used tires are thoroughly inspected with plenty of tread life left. Stop by 568 Madison Ave or call us for a free quote.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>All major brands in stock</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>New and quality used tires</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Free mounting & balancing with purchase</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Cars, trucks, SUVs & commercial</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">GET A FREE TIRE QUOTE <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">GET A FREE TIRE QUOTE <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -370,7 +375,7 @@
   <section class="section section--dark" id="balancing">
     <div class="service-detail">
       <div class="service-detail__image fade-in-left">
-        <img src="https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=800&h=680&fit=crop" alt="Mechanic working on tire balancing and flat repair at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=400&h=340&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=600&h=510&fit=crop&auto=format&q=70 600w, https://plus.unsplash.com/premium_photo-1675810094948-d4634e766d2b?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic working on tire balancing and flat repair">
       </div>
       <div class="service-detail__content fade-in-right">
         <span class="section-label">BALANCING</span>
@@ -380,23 +385,23 @@
         <p>We also service and reset TPMS (Tire Pressure Monitoring System) sensors so your dashboard warning lights are properly calibrated after any tire work.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>High-speed computerized balancing</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Emergency flat tire repair</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Puncture repair, patching & plugging</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>TPMS sensor service & reset</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">GET FLAT TIRE HELP NOW <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">GET FLAT TIRE HELP NOW <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -407,7 +412,7 @@
   <section class="section" id="tune-ups">
     <div class="service-detail service-detail--reversed">
       <div class="service-detail__image fade-in-right">
-        <img src="https://plus.unsplash.com/premium_photo-1661299297745-5aefcfc1561d?w=800&h=680&fit=crop" alt="Mechanic performing engine tune-up and diagnostics at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1661299297745-5aefcfc1561d?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1661299297745-5aefcfc1561d?w=400&h=340&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1661299297745-5aefcfc1561d?w=600&h=510&fit=crop&auto=format&q=70 600w, https://plus.unsplash.com/premium_photo-1661299297745-5aefcfc1561d?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic performing engine tune-up and diagnostics">
       </div>
       <div class="service-detail__content fade-in-left">
         <span class="section-label">TUNE-UPS</span>
@@ -417,23 +422,23 @@
         <p>If your car is running rough, stalling, getting poor gas mileage, or the check engine light is on, it's probably time for a tune-up. Drive over or call us for a free diagnosis.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Spark plugs, filters & ignition</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Full engine diagnostic scan</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Improve gas mileage & performance</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Foreign & domestic vehicles</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">SCHEDULE A TUNE-UP <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">SCHEDULE A TUNE-UP <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -444,7 +449,7 @@
   <section class="section section--dark" id="brake-repair">
     <div class="service-detail">
       <div class="service-detail__image fade-in-left">
-        <img src="https://plus.unsplash.com/premium_photo-1661299263057-fb0b4ba31f91?w=800&h=680&fit=crop" alt="Mechanic performing brake repair and inspection at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1661299263057-fb0b4ba31f91?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1661299263057-fb0b4ba31f91?w=400&h=340&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1661299263057-fb0b4ba31f91?w=600&h=510&fit=crop&auto=format&q=70 600w, https://plus.unsplash.com/premium_photo-1661299263057-fb0b4ba31f91?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic performing brake repair and inspection">
       </div>
       <div class="service-detail__content fade-in-right">
         <span class="section-label">BRAKES</span>
@@ -454,23 +459,23 @@
         <p>Honest diagnosis, always. We'll explain what needs to be fixed and what doesn't. Same-day brake service available for most vehicles.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Full brake system inspection</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Pads, rotors, calipers & fluid service</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Same-day service available</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Honest diagnosis, no upsells</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">SCHEDULE BRAKE SERVICE <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">SCHEDULE BRAKE SERVICE <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -481,7 +486,7 @@
   <section class="section" id="shocks">
     <div class="service-detail service-detail--reversed">
       <div class="service-detail__image fade-in-right">
-        <img src="https://plus.unsplash.com/premium_photo-1750828974159-c6f9913891f5?w=800&h=680&fit=crop" alt="Shock and strut replacement service at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1750828974159-c6f9913891f5?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1750828974159-c6f9913891f5?w=400&h=340&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1750828974159-c6f9913891f5?w=600&h=510&fit=crop&auto=format&q=70 600w, https://plus.unsplash.com/premium_photo-1750828974159-c6f9913891f5?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Shock and strut replacement service">
       </div>
       <div class="service-detail__content fade-in-left">
         <span class="section-label">SHOCKS & STRUTS</span>
@@ -491,23 +496,23 @@
         <p>We'll give you an honest assessment and only replace what actually needs replacing. No guesswork, no unnecessary parts.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Shocks & struts replacement</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Control arms, ball joints & tie rods</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Full suspension inspection</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>All makes & models</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">GET SUSPENSION CHECKED <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">GET SUSPENSION CHECKED <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -518,7 +523,7 @@
   <section class="section section--dark" id="wheel-alignment">
     <div class="service-detail">
       <div class="service-detail__image fade-in-left">
-        <img src="https://plus.unsplash.com/premium_photo-1663040384129-92ea7bf463c7?w=800&h=680&fit=crop" alt="Mechanic performing precision wheel alignment service at Madison Avenue Tires in Paterson NJ">
+        <img width="800" height="680" loading="lazy" decoding="async" src="https://plus.unsplash.com/premium_photo-1663040384129-92ea7bf463c7?w=800&h=680&fit=crop&auto=format&q=70" srcset="https://plus.unsplash.com/premium_photo-1663040384129-92ea7bf463c7?w=400&h=340&fit=crop&auto=format&q=70 400w, https://plus.unsplash.com/premium_photo-1663040384129-92ea7bf463c7?w=600&h=510&fit=crop&auto=format&q=70 600w, https://plus.unsplash.com/premium_photo-1663040384129-92ea7bf463c7?w=800&h=680&fit=crop&auto=format&q=70 800w" sizes="(max-width: 768px) calc(100vw - 40px), 600px" alt="Mechanic performing precision wheel alignment service">
       </div>
       <div class="service-detail__content fade-in-right">
         <span class="section-label">ALIGNMENT</span>
@@ -528,23 +533,23 @@
         <p>Quick turnaround, honest pricing, and we'll show you the before and after readings so you can see exactly what we corrected.</p>
         <div class="why-us__features">
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Precision computerized alignment</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Extends tire life & improves handling</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Before & after readings provided</span>
           </div>
           <div class="why-us__feature">
-            <div class="why-us__feature-icon"><i data-lucide="check"></i></div>
+            <div class="why-us__feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
             <span>Quick turnaround, honest pricing</span>
           </div>
         </div>
-        <a href="contact.html" class="btn btn--primary">BOOK ALIGNMENT <i data-lucide="arrow-right"></i></a>
+        <a href="contact.html" class="btn btn--primary">BOOK ALIGNMENT <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </div>
     </div>
   </section>
@@ -554,22 +559,24 @@
     <h2>NEED AUTO REPAIR OR TIRE SERVICE IN PATERSON?</h2>
     <p>Stop by Madison Avenue Tires & Wheels at 568 Madison Ave or call us now. No appointment needed, open Mon–Fri 8am–6pm, Sat 8am–5pm.</p>
     <div class="cta-section__buttons">
-      <a href="tel:9732793737" class="btn btn--dark"><i data-lucide="phone"></i> CALL (973) 279-3737</a>
-      <a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank" class="btn btn--outline-dark"><i data-lucide="map-pin"></i> GET DIRECTIONS</a>
+      <a href="tel:9732793737" class="btn btn--dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg> CALL (973) 279-3737</a>
+      <a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank" class="btn btn--outline-dark"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> GET DIRECTIONS</a>
     </div>
   </section>
 
   <!-- FOOTER -->
+  </main>
+
   <footer class="footer">
     <div class="footer__top">
       <div class="footer__brand">
         <div class="footer__brand-logo">
-          <img src="madison-logo.png" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="footer__brand-logo-img">
+          <img width="262" height="180" src="madison-logo.webp" alt="Madison Avenue Tires & Wheels, Tire Shop in Paterson NJ" class="footer__brand-logo-img">
         </div>
         <p>568 Madison Ave, Paterson, NJ 07514. Your neighborhood tire shop, open Mon–Fri 8am–6pm, Sat 8am–5pm. Serving Paterson, Clifton, Passaic, Totowa, Wayne, Fair Lawn & all of Passaic County.</p>
       </div>
       <div class="footer__col">
-        <h4>Services</h4>
+        <h2>Services</h2>
         <ul>
           <li><a href="services.html#auto-repair">Auto Repair, Foreign & Domestic</a></li>
           <li><a href="services.html#tire-sales">New & Used Tires</a></li>
@@ -578,36 +585,31 @@
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Company</h4>
+        <h2>Company</h2>
         <ul>
           <li><a href="about.html">About Us</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li><a href="#">Careers</a></li>
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Contact</h4>
+        <h2>Contact</h2>
         <ul>
           <li><a href="tel:9732793737">(973) 279-3737</a></li>
           <li><a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank">568 Madison Ave</a></li>
           <li><a href="https://maps.google.com/?q=568+Madison+Ave+Paterson+NJ" target="_blank">Paterson, NJ 07514</a></li>
-          <li><a href="#" class="highlight">Open Mon–Fri 8am–6pm, Sat 8am–5pm</a></li>
+          <li><span class="highlight">Open Mon–Fri 8am–6pm, Sat 8am–5pm (Eastern Time)</span></li>
         </ul>
       </div>
     </div>
     <div class="footer__divider"></div>
     <div class="footer__bottom">
       <p>&copy; 2026 Madison Avenue Tires & Wheels, Inc. All rights reserved.</p>
-      <div class="footer__socials">
-        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
-        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
-        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
-      </div>
+      <nav class="footer__legal" aria-label="Legal"><a href="privacy.html">Privacy</a><a href="accessibility.html">Accessibility</a></nav>
     </div>
   </footer>
 
-  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="track.js"></script>
   <script src="main.js"></script>
 </body>
 </html>

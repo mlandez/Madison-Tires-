@@ -1,3 +1,6 @@
+// Google Fonts load without blocking the first paint: the stylesheet starts as media="print" and switches here (no inline handler, so the CSP needs no 'unsafe-inline' for scripts)
+document.querySelectorAll('link[data-async-css]').forEach(function (l) { l.media = 'all'; });
+
 /* ============================================
    MADISON TIRES & WHEELS — Main JavaScript
    ============================================ */
@@ -14,12 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileToggle.addEventListener('click', () => {
       navLinks.classList.toggle('open');
       if (navCta) navCta.classList.toggle('mobile-show');
-      const icon = mobileToggle.querySelector('i');
-      if (navLinks.classList.contains('open')) {
-        icon.setAttribute('data-lucide', 'x'); lucide.createIcons();
-      } else {
-        icon.setAttribute('data-lucide', 'menu'); lucide.createIcons();
-      }
+      mobileToggle.setAttribute('aria-expanded', navLinks.classList.contains('open') ? 'true' : 'false');
     });
 
     // Close menu when clicking a link
@@ -27,8 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
       link.addEventListener('click', () => {
         navLinks.classList.remove('open');
         if (navCta) navCta.classList.remove('mobile-show');
-        const icon = mobileToggle.querySelector('i');
-        icon.setAttribute('data-lucide', 'menu'); lucide.createIcons();
+        mobileToggle.setAttribute('aria-expanded', 'false');
       });
     });
 
@@ -37,8 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.target === navLinks) {
         navLinks.classList.remove('open');
         if (navCta) navCta.classList.remove('mobile-show');
-        const icon = mobileToggle.querySelector('i');
-        icon.setAttribute('data-lucide', 'menu'); lucide.createIcons();
+        mobileToggle.setAttribute('aria-expanded', 'false');
       }
     });
   }
@@ -143,5 +139,4 @@ document.addEventListener('DOMContentLoaded', () => {
     requestAnimationFrame(update);
   }
 
-  lucide.createIcons();
 });

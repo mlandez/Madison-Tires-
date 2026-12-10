@@ -17,7 +17,7 @@
   --teal: #00D4FF;
   --white: #FFFFFF;
   --gray-light: #AAAAAA;
-  --gray-mid: #777777;
+  --gray-mid: #8C8C8C; /* was #777777: 4.2-4.4:1 on the dark cards, under WCAG AA (audit Nov 2026, D1) */
   --gray-dark: #2A2A2A;
   --black: #050505;
   --font-heading: 'Chakra Petch', 'Oswald', sans-serif;
@@ -38,6 +38,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip; /* hero speed lines and slide-in sections made phones scroll sideways (audit Nov 2026, D9) */
 }
 
 body {
@@ -46,7 +47,7 @@ body {
   color: var(--white);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {
@@ -102,7 +103,7 @@ p {
   font-family: var(--font-body);
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--blue);
+  color: #3385FF; /* --blue was 4.09:1 on the page background (audit Nov 2026, D1) */
   letter-spacing: 0.05em;
   font-style: normal;
 }
@@ -916,7 +917,7 @@ p {
   line-height: 1.7;
 }
 
-.footer__col h4 {
+.footer__col h4, .footer__col h2 {
   font-family: var(--font-heading);
   font-size: 0.875rem;
   font-weight: 600;
@@ -1152,7 +1153,7 @@ p {
   padding: 40px;
 }
 
-.contact-form h3 {
+.contact-form h3, .contact-form h2 {
   font-size: 1.5rem;
   margin-bottom: 24px;
 }
@@ -1257,7 +1258,7 @@ p {
   gap: 24px;
 }
 
-.info-card h3 {
+.info-card h3, .info-card h2 {
   font-size: 1.5rem;
 }
 
@@ -1283,8 +1284,13 @@ p {
   color: var(--blue-light);
 }
 
+.info-row__text {
+  min-width: 0;
+}
+
 .info-row__text strong {
   display: block;
+  overflow-wrap: anywhere;
   font-family: var(--font-body);
   font-size: 0.875rem;
   font-weight: 600;
@@ -1296,6 +1302,16 @@ p {
   color: var(--gray-mid);
 }
 
+.info-row__maplink {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--blue-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .hours-card {
   background: linear-gradient(135deg, #0066FF, #00A3FF);
   border-radius: var(--radius);
@@ -1305,7 +1321,7 @@ p {
   gap: 16px;
 }
 
-.hours-card h3 {
+.hours-card h3, .hours-card h2 {
   color: var(--white);
   font-size: 1.25rem;
 }
@@ -1886,7 +1902,7 @@ p {
 /* --- Services Page: Hero with Background Image --- */
 .page-hero--services {
   position: relative;
-  background: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1600&h=600&fit=crop') center/cover no-repeat;
+  background: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&h=450&fit=crop&auto=format&q=70') center/cover no-repeat;
   min-height: 320px;
 }
 
@@ -2305,3 +2321,114 @@ p {
     padding: 48px 16px;
   }
 }
+
+
+/* ===== Website audit Nov 2026 fixes ===== */
+
+/* D7: skip link and a visible keyboard focus ring everywhere */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 10000;
+  padding: 12px 18px;
+  background: var(--white);
+  color: #000;
+  font-family: var(--font-readable);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+}
+.skip-link:focus { top: 12px; }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--blue-cyan);
+  outline-offset: 3px;
+}
+
+/* B3, J2: required / optional marks on form labels */
+.form-hint {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--gray-light);
+}
+
+/* D15, J12, B9: announced result message under the form */
+.form-status {
+  margin: 0 0 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-readable);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--white);
+}
+.form-status p { margin: 6px 0 0; color: var(--white); }
+.form-status a { color: var(--white); text-decoration: underline; }
+.form-status--ok { background: #0f2e22; border: 1px solid #10b981; }
+.form-status--error { background: #3a1212; border: 1px solid #ef4444; }
+
+/* A2, A3, A7: legal links in the footer (replaced empty social icons, K3) */
+.footer__legal { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer__legal a {
+  color: var(--gray-light);
+  font-size: 0.85rem;
+  padding: 6px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer__legal a:hover { color: var(--white); }
+
+/* A4, J3: where the quoted reviews come from */
+.testimonials__source {
+  max-width: 640px;
+  margin: 14px auto 0;
+  color: var(--gray-light);
+  font-family: var(--font-readable);
+  font-size: 0.95rem;
+}
+.testimonials__source a { color: var(--blue-light); text-decoration: underline; }
+
+/* Legal and 404 pages */
+.legal-page { max-width: 760px; margin: 0 auto; padding: 140px 24px 80px; font-family: var(--font-readable); }
+.legal-page h1 { font-family: var(--font-heading); font-size: clamp(2rem, 5vw, 2.8rem); margin-bottom: 8px; }
+.legal-page h2 { font-family: var(--font-heading); font-size: 1.4rem; margin: 36px 0 10px; }
+.legal-page p, .legal-page li { color: var(--gray-light); line-height: 1.7; margin-bottom: 12px; }
+.legal-page ul { padding-left: 22px; list-style: disc; }
+.legal-page a { color: var(--blue-light); text-decoration: underline; }
+.legal-page .legal-updated { color: var(--gray-mid); font-size: 0.9rem; }
+
+/* D16: no endless motion for visitors who ask for less, and the looping effects stop within 5 seconds for everyone */
+/* WCAG 2.2.2: every loop now finishes within 5 seconds of page load */
+.navbar__cta { animation-iteration-count: 1 !important; }
+.hero .speed-line { animation-iteration-count: 1 !important; }
+.hero__badge-dot { animation-iteration-count: 2 !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .fade-in, .fade-in-left, .fade-in-right { opacity: 1 !important; transform: none !important; }
+}
+
+/* C4: width/height attributes now give the browser each image's shape; CSS still sets the displayed size */
+:where(img[width][height]) { height: auto; max-width: 100%; }
+
+/* Footer: the hours line is now plain text (it was a dead "#" link, G8); keep it the size of its neighbours and keep the columns apart */
+.footer__top { gap: 40px; }
+.footer__col span.highlight { font-family: var(--font-body); font-size: 0.75rem; display: block; max-width: 220px; }
+@media (max-width: 768px) {
+  .footer__top { gap: 0; }
+  .footer__col span.highlight { padding: 12px 0; max-width: none; }
+}
+
+/* Mobile menu button: both icons are in the markup now (the icon library is gone); show the one that matches the state */
+.navbar__mobile-toggle .icon-close { display: none; }
+.navbar__mobile-toggle[aria-expanded="true"] .icon-open { display: none; }
+.navbar__mobile-toggle[aria-expanded="true"] .icon-close { display: inline-block; }
